@@ -1,0 +1,31 @@
+# Core Dependencies
+# Add your packages here as you progress
+
+# Week 1-2
+# numpy
+# pandas
+# matplotlib
+# transformers
+# tokenizers
+
+# Week 3
+# langchain
+# PyPDF2
+# sentence-transformers
+# faiss-cpu
+# openai
+
+# Week 4-5
+# requests
+# beautifulsoup4
+# wikipedia-api
+
+# Week 6
+# diffusers
+# torch
+# torchvision
+# clip
+
+# Week 7-12
+# streamlit
+# gradio
