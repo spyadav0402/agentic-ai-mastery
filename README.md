@@ -12,139 +12,139 @@ A comprehensive 12-week learning roadmap for becoming a Python Agentic AI Develo
 
 ## 📚 Complete 12-Week Roadmap
 
-### **Week 1 – Python Foundations**
+### Week 1 – Python Foundations
 
-| Day | Focus | Tasks | Tools | Checkpoint |
-|-----|-------|-------|-------|-----------|
-| 1 | Python Basics | Variables, Data Types, Operators, Input/Output | Python | Build calculator |
-| 2 | Conditions & Loops | if-else, for loop, while loop, list comprehension | Python | Number guessing game |
-| 3 | Functions | Functions, lambda, arguments, return values | Python | Utility methods library |
-| 4 | OOP | Class, Object, Inheritance, Polymorphism | Python | Employee Management System |
-| 5 | File Handling | JSON, CSV, Exception Handling | Python | Read/write JSON file |
-| Weekend | Project | Resume Parser CLI | Python | Extract name, email, skills |
+| Day | Focus | Tasks | Tools | Best Resource | Checkpoint |
+|-----|-------|-------|-------|---------------|-----------|
+| 1 | Python Basics | Variables, Data Types, Operators, Input/Output | Python | Automate the Boring Stuff / Corey Schafer / Python Official Tutorial | Build Calculator |
+| 2 | Conditions & Loops | if-else, for, while, list comprehension | Python | Automate the Boring Stuff / Corey Schafer / Python Docs | Number Guessing Game |
+| 3 | Functions | Functions, lambda, arguments, return values | Python | Corey Schafer Functions / Python Docs / ATBS | Utility Methods Library |
+| 4 | OOP | Class, Object, Inheritance, Polymorphism | Python | Corey Schafer OOP / Programming with Mosh / Python OOP Docs | Employee Management System |
+| 5 | File Handling | JSON, CSV, Exception Handling, Logging | Python | ATBS / Corey Schafer Logging / Python Docs | Read/Write JSON |
+| Weekend | Project | Resume Parser CLI | Python | Combine Days 1–5 | Extract Name, Email, Skills |
 
-### **Week 2 – Python for AI**
+### Week 2 – Python for AI
 
-| Day | Focus | Tasks | Tools | Checkpoint |
-|-----|-------|-------|-------|-----------|
-| 6 | NumPy Basics | Arrays, Indexing, Slicing | NumPy | Matrix operations |
-| 7 | NumPy Advanced | Broadcasting, Vectorization | NumPy | Matrix calculator |
-| 8 | Pandas Basics | DataFrame, Series, Filtering | Pandas | Employee data analysis |
-| 9 | Pandas Advanced | GroupBy, Merge, Missing Values | Pandas | Sales report analysis |
-| 10 | Text Processing | Regex, String Cleaning, Tokenization | re, nltk | Resume cleaner |
-| Weekend | Project | Resume Analyzer | Pandas, Regex | Extract structured data |
+| Day | Focus | Tasks | Tools | Best Resource | Checkpoint |
+|-----|-------|-------|-------|---------------|-----------|
+| 6 | NumPy Basics | Arrays, Indexing, Slicing | NumPy | NumPy Docs / Keith Galli / freeCodeCamp | Matrix Operations |
+| 7 | NumPy Advanced | Broadcasting, Vectorization | NumPy | NumPy Docs / CampusX / Keith Galli | Matrix Calculator |
+| 8 | Pandas Basics | DataFrame, Series, Filtering | Pandas | Pandas Docs / Data School / Corey Schafer | Employee Data Analysis |
+| 9 | Pandas Advanced | GroupBy, Merge, Missing Values | Pandas | Pandas Docs / Data School / CampusX | Sales Report Analysis |
+| 10 | Text Processing | Regex, String Cleaning, Tokenization | Regex, NLTK | Python Regex HOWTO / Corey Schafer / NLTK Docs | Resume Cleaner |
+| Weekend | Project | Resume Analyzer | Pandas, Regex | Pandas Docs / Real Python / Practice Dataset | Extract Structured Data |
 
-### **Week 3 – AI + PyTorch**
+### Week 3 – AI + PyTorch
 
-| Day | Focus | Tasks | Tools | Checkpoint |
-|-----|-------|-------|-------|-----------|
-| 11 | AI Foundations | AI vs ML vs DL vs GenAI | Notes | Explain differences |
-| 12 | Neural Networks | Neurons, Layers, Activations | PyTorch | Draw NN architecture |
-| 13 | Tensors | Tensor Creation, Shapes, Operations | PyTorch | Matrix multiplication |
-| 14 | Autograd | Gradients, Backpropagation | PyTorch | Compute gradients |
-| 15 | Training Loop | Loss, Optimizer, Epochs | PyTorch | Train simple model |
-| Weekend | Project | House Price Predictor | PyTorch | Predict prices |
+| Day | Focus | Tasks | Tools | Best Resource | Checkpoint |
+|-----|-------|-------|-------|---------------|-----------|
+| 11 | AI Foundations | AI vs ML vs DL vs GenAI | Notes | Andrew Ng / StatQuest / Andrej Karpathy | Explain Differences |
+| 12 | Neural Networks | Neurons, Layers, Activations | PyTorch | 3Blue1Brown / StatQuest / Andrew Ng | Draw NN Architecture |
+| 13 | Tensors | Tensor Creation, Shapes, Operations | PyTorch | PyTorch Tutorials / Daniel Bourke / LearnPyTorch | Matrix Multiplication |
+| 14 | Autograd | Gradients, Backpropagation | PyTorch | PyTorch Docs / Daniel Bourke / LearnPyTorch | Compute Gradients |
+| 15 | Training Loop | Loss, Optimizer, Epochs | PyTorch | LearnPyTorch / PyTorch Tutorials / freeCodeCamp | Train Simple Model |
+| Weekend | Project | House Price Predictor | PyTorch | Daniel Bourke / LearnPyTorch | Predict Prices |
 
-### **Week 4 – NLP + LLM Foundations**
+### Week 4 – NLP + LLM Foundations
 
-| Day | Focus | Tasks | Tools | Checkpoint |
-|-----|-------|-------|-------|-----------|
-| 16 | NLP Basics | NLP Pipeline, Cleaning | NLTK | Process text |
-| 17 | Tokenization | BPE, WordPiece, Tokens | Transformers | Tokenize text |
-| 18 | Embeddings | Sentence Embeddings | Sentence Transformers | Generate embeddings |
-| 19 | Attention | Query, Key, Value | Transformers | Explain attention |
-| 20 | Transformers | Encoder, Decoder | Transformers | Understand architecture |
-| Weekend | Project | Semantic Search | Transformers | Search similar text |
+| Day | Focus | Tasks | Tools | Best Resource | Checkpoint |
+|-----|-------|-------|-------|---------------|-----------|
+| 16 | NLP Basics | NLP Pipeline, Cleaning | NLTK | NLTK Book / DeepLearning.AI / Krish Naik | Process Text |
+| 17 | Tokenization | BPE, WordPiece, Tokens | Transformers | Hugging Face NLP Course / Jay Alammar / DeepLearning.AI | Tokenize Text |
+| 18 | Embeddings | Sentence Embeddings | Sentence Transformers | SBERT Docs / James Briggs / HF Course | Generate Embeddings |
+| 19 | Attention | Query, Key, Value | Transformers | Illustrated Transformer / Andrej Karpathy / 3Blue1Brown | Explain Attention |
+| 20 | Transformers | Encoder, Decoder | Transformers | HF Course / Karpathy / Jay Alammar | Understand Architecture |
+| Weekend | Project | Semantic Search | Transformers | James Briggs / HF Course / SBERT | Search Similar Text |
 
-### **Week 5 – Hugging Face**
+### Week 5 – Hugging Face
 
-| Day | Focus | Tasks | Tools | Checkpoint |
-|-----|-------|-------|-------|-----------|
-| 21 | HF Basics | Install & Explore Models | Hugging Face | Load model |
-| 22 | Inference | Run LLM | Transformers | Generate text |
-| 23 | Pipelines | Text Generation Pipeline | Transformers | Pipeline works |
-| 24 | Embeddings | Generate Embeddings | Sentence Transformers | Vector generation |
-| 25 | Model Usage | Prompting & Inference | HF Models | Compare outputs |
-| Weekend | Project | LLM Playground | Hugging Face | Generate responses |
+| Day | Focus | Tasks | Tools | Best Resource | Checkpoint |
+|-----|-------|-------|-------|---------------|-----------|
+| 21 | HF Basics | Install & Explore Models | HF | HF Course / HF Docs / AssemblyAI | Load Model |
+| 22 | Inference | Run LLM | Transformers | HF Course / Karpathy / HF Docs | Generate Text |
+| 23 | Pipelines | Text Generation Pipeline | Transformers | HF Docs / HF Course / freeCodeCamp | Pipeline Works |
+| 24 | Embeddings | Generate Embeddings | Sentence Transformers | SBERT Docs / HF Course / James Briggs | Vector Generation |
+| 25 | Model Usage | Prompting & Inference | HF Models | HF Prompt Guide / OpenAI Guide / Anthropic Guide | Compare Outputs |
+| Weekend | Project | LLM Playground | HF | Combine Days 21–25 | Generate Responses |
 
-### **Week 6 – RAG Foundations**
+### Week 6 – RAG Foundations
 
-| Day | Focus | Tasks | Tools | Checkpoint |
-|-----|-------|-------|-------|-----------|
-| 26 | RAG Basics | Retrieval + Generation | LangChain | Explain RAG |
-| 27 | PDF Parsing | Extract Content | PyPDF | Parse PDF |
-| 28 | Chunking | Fixed & Semantic Chunking | LangChain | Create chunks |
-| 29 | Embeddings Storage | Store Vectors | ChromaDB | Store embeddings |
-| 30 | Retrieval | Similarity Search | ChromaDB | Retrieve chunks |
-| Weekend | Project | PDF Chatbot | LangChain, Chroma | Answer PDF questions |
+| Day | Focus | Tasks | Tools | Best Resource | Checkpoint |
+|-----|-------|-------|-------|---------------|-----------|
+| 26 | RAG Basics | Retrieval + Generation | LangChain | LangChain Academy / James Briggs / Sam Witteveen | Explain RAG |
+| 27 | PDF Parsing | Extract Content | PyPDF | LangChain Docs / PyPDF Docs / James Briggs | Parse PDF |
+| 28 | Chunking | Fixed & Semantic Chunking | LangChain | LangChain Docs / James Briggs / Full Stack Retrieval | Create Chunks |
+| 29 | Embeddings Storage | Store Vectors | ChromaDB | Chroma Docs / LangChain Docs / James Briggs | Store Embeddings |
+| 30 | Retrieval | Similarity Search | ChromaDB | Chroma Docs / LangChain Retrieval Docs / Sam Witteveen | Retrieve Chunks |
+| Weekend | Project | PDF Chatbot | LangChain, Chroma | James Briggs / LangChain Academy | Answer PDF Questions |
 
-### **Week 7 – Advanced RAG**
+### Week 7 – Advanced RAG
 
-| Day | Focus | Tasks | Tools | Checkpoint |
-|-----|-------|-------|-------|-----------|
-| 31 | FAISS | Vector Search | FAISS | Search vectors |
-| 32 | ChromaDB | Collection Management | ChromaDB | Store documents |
-| 33 | Hybrid Search | Keyword + Semantic | ChromaDB | Better retrieval |
-| 34 | Re-ranking | Improve Results | Cross Encoder | Rank responses |
-| 35 | Evaluation | Hallucination Checks | LangSmith | Evaluate answers |
-| Weekend | Project | Knowledge Assistant | RAG Stack | Multi-document QA |
+| Day | Focus | Tasks | Tools | Best Resource | Checkpoint |
+|-----|-------|-------|-------|---------------|-----------|
+| 31 | FAISS | Vector Search | FAISS | FAISS Docs / James Briggs / Full Stack Retrieval | Search Vectors |
+| 32 | ChromaDB | Collections | ChromaDB | Chroma Docs / LangChain Docs | Store Documents |
+| 33 | Hybrid Search | Keyword + Semantic | ChromaDB | James Briggs / Weaviate Blogs / Full Stack Retrieval | Better Retrieval |
+| 34 | Re-ranking | Improve Results | Cross Encoder | SBERT Docs / James Briggs / Cohere Rerank | Rank Responses |
+| 35 | Evaluation | Hallucination Checks | LangSmith | LangSmith Docs / LangChain Academy | Evaluate Answers |
+| Weekend | Project | Knowledge Assistant | RAG Stack | Combine Days 31–35 | Multi-document QA |
 
-### **Week 8 – Prompt Engineering + Tool Calling**
+### Week 8 – Prompt Engineering + Tool Calling
 
-| Day | Focus | Tasks | Tools | Checkpoint |
-|-----|-------|-------|-------|-----------|
-| 36 | Zero-Shot | Prompt Design | OpenAI/HF | Create prompts |
-| 37 | Few-Shot | Example-based Prompts | OpenAI/HF | Improve responses |
-| 38 | Chain of Thought | Reasoning Prompts | LLM | Solve logic tasks |
-| 39 | Function Calling | API Calling | OpenAI | Call external API |
-| 40 | Tool Calling | Multiple Tools | OpenAI | Execute tool workflow |
-| Weekend | Project | AI Assistant | LLM + APIs | Execute actions |
+| Day | Focus | Tasks | Tools | Best Resource | Checkpoint |
+|-----|-------|-------|-------|---------------|-----------|
+| 36 | Zero-Shot | Prompt Design | OpenAI | OpenAI Prompt Guide / Anthropic Docs | Create Prompts |
+| 37 | Few-Shot | Example-Based Prompts | OpenAI | DeepLearning.AI Prompt Engineering / OpenAI Docs | Improve Responses |
+| 38 | Chain of Thought | Reasoning Prompts | LLM | Karpathy / OpenAI Docs / Anthropic | Solve Logic Tasks |
+| 39 | Function Calling | API Calling | OpenAI | OpenAI Function Calling Docs / Cookbook | Call External API |
+| 40 | Tool Calling | Multiple Tools | OpenAI | OpenAI Agents Guide / LangChain | Tool Workflow |
+| Weekend | Project | AI Assistant | LLM + APIs | OpenAI Docs / LangChain | Execute Actions |
 
-### **Week 9 – LangChain**
+### Week 9 – LangChain
 
-| Day | Focus | Tasks | Tools | Checkpoint |
-|-----|-------|-------|-------|-----------|
-| 41 | Chains | Sequential Workflows | LangChain | Build chain |
-| 42 | Prompt Templates | Dynamic Prompts | LangChain | Template system |
-| 43 | Memory | Conversation Memory | LangChain | Chat memory |
-| 44 | Agents | Tool Selection | LangChain | Agent execution |
-| 45 | Tools | API Integration | LangChain | Tool usage |
-| Weekend | Project | Research Assistant | LangChain | Research topic |
+| Day | Focus | Tasks | Tools | Best Resource | Checkpoint |
+|-----|-------|-------|-------|---------------|-----------|
+| 41 | Chains | Sequential Workflows | LangChain | LangChain Academy / Docs / James Briggs | Build Chain |
+| 42 | Prompt Templates | Dynamic Prompts | LangChain | LangChain Docs / Academy | Template System |
+| 43 | Memory | Conversation Memory | LangChain | LangChain Docs / Sam Witteveen | Chat Memory |
+| 44 | Agents | Tool Selection | LangChain | LangChain Academy / AI Jason | Agent Execution |
+| 45 | Tools | API Integration | LangChain | LangChain Docs / James Briggs | Tool Usage |
+| Weekend | Project | Research Assistant | LangChain | LangChain Academy | Research Topic |
 
-### **Week 10 – LangGraph + Agentic AI**
+### Week 10 – LangGraph + Agentic AI
 
-| Day | Focus | Tasks | Tools | Checkpoint |
-|-----|-------|-------|-------|-----------|
-| 46 | LangGraph Basics | Nodes & Edges | LangGraph | Draw workflow |
-| 47 | State Management | Shared State | LangGraph | State persistence |
-| 48 | ReAct | Reason + Act | LangGraph | ReAct agent |
-| 49 | Planning | Task Decomposition | LangGraph | Planning workflow |
-| 50 | Reflection | Self-Improvement | LangGraph | Improve output |
-| Weekend | Project | Autonomous Research Agent | LangGraph | End-to-end agent |
+| Day | Focus | Tasks | Tools | Best Resource | Checkpoint |
+|-----|-------|-------|-------|---------------|-----------|
+| 46 | LangGraph Basics | Nodes & Edges | LangGraph | LangGraph Docs / LangChain Academy / AI Jason | Draw Workflow |
+| 47 | State Management | Shared State | LangGraph | LangGraph Docs / AI Jason | State Persistence |
+| 48 | ReAct | Reason + Act | LangGraph | LangGraph Docs / ReAct Paper / AI Jason | ReAct Agent |
+| 49 | Planning | Task Decomposition | LangGraph | AI Jason / LangGraph Academy | Planning Workflow |
+| 50 | Reflection | Self-Improvement | LangGraph | LangGraph Academy / Anthropic Research | Improve Output |
+| Weekend | Project | Autonomous Research Agent | LangGraph | LangGraph Academy | End-to-End Agent |
 
-### **Week 11 – MCP + Multi-Agent Systems**
+### Week 11 – MCP + Multi-Agent Systems
 
-| Day | Focus | Tasks | Tools | Checkpoint |
-|-----|-------|-------|-------|-----------|
-| 51 | MCP Basics | Protocol Concepts | MCP Docs | Explain MCP |
-| 52 | Agent Communication | Messaging | LangGraph | Agent interaction |
-| 53 | Coordinator Agent | Task Assignment | LangGraph | Delegate work |
-| 54 | Worker Agents | Specialized Agents | LangGraph | Complete tasks |
-| 55 | Collaboration | Multi-Agent Workflow | LangGraph | Agent cooperation |
-| Weekend | Project | AI Hiring Assistant | MCP + LangGraph | Multi-agent system |
+| Day | Focus | Tasks | Tools | Best Resource | Checkpoint |
+|-----|-------|-------|-------|---------------|-----------|
+| 51 | MCP Basics | Protocol Concepts | MCP | MCP Docs / Anthropic MCP Examples | Explain MCP |
+| 52 | Agent Communication | Messaging | LangGraph | LangGraph Multi-Agent Docs / AI Jason | Agent Interaction |
+| 53 | Coordinator Agent | Task Assignment | LangGraph | LangGraph Docs / CrewAI Concepts | Delegate Work |
+| 54 | Worker Agents | Specialized Agents | LangGraph | AI Jason / CrewAI Tutorials | Complete Tasks |
+| 55 | Collaboration | Multi-Agent Workflow | LangGraph | LangGraph Academy / CrewAI | Agent Cooperation |
+| Weekend | Project | AI Hiring Assistant | MCP + LangGraph | Combine Days 51–55 | Multi-Agent System |
 
-### **Week 12 – Production AI**
+### Week 12 – Production AI
 
-| Day | Focus | Tasks | Tools | Checkpoint |
-|-----|-------|-------|-------|-----------|
-| 56 | FastAPI | REST APIs | FastAPI | Working API |
-| 57 | Docker | Containerization | Docker | Docker image |
-| 58 | Redis | Caching | Redis | Cached responses |
-| 59 | AWS | Deployment | AWS EC2, S3 | Live deployment |
-| 60 | Monitoring | Logging & Observability | Logging | Monitor app |
-| Weekend | Project | Deploy AI Agent | FastAPI, Docker, AWS | Public endpoint |
+| Day | Focus | Tasks | Tools | Best Resource | Checkpoint |
+|-----|-------|-------|-------|---------------|-----------|
+| 56 | FastAPI | REST APIs | FastAPI | FastAPI Docs / Tech With Tim / freeCodeCamp | Working API |
+| 57 | Docker | Containerization | Docker | TechWorld with Nana / Docker Docs / KodeKloud | Docker Image |
+| 58 | Redis | Caching | Redis | Redis Docs / freeCodeCamp / Traversy Media | Cached Responses |
+| 59 | AWS | Deployment | AWS | AWS Skill Builder / Stephane Maarek / AWS Docs | Live Deployment |
+| 60 | Monitoring | Logging & Observability | Logging | OpenTelemetry Docs / AWS CloudWatch / Grafana | Monitor App |
+| Weekend | Project | Deploy AI Agent | FastAPI, Docker, AWS | Combine Days 56–60 | Public Endpoint |
 
-### **Final Capstone (Days 61–84)**
+## Final Capstone (Days 61–84)
 
 | Phase | Focus | Tools | Checkpoint |
 |-------|-------|-------|-----------|
@@ -209,7 +209,7 @@ agentic-ai-mastery/
 ✅ **Weeks 8-9**: Master prompt engineering and LangChain  
 ✅ **Weeks 10-11**: Create agentic systems with LangGraph and MCP  
 ✅ **Week 12**: Deploy production-ready AI applications  
-✅ **Capstone**: Build an end-to-end AI Recruiter system  
+✅ **Capstone**: Build an end-to-end AI Recruiter system
 
 ## 📊 Learning Outcomes
 
@@ -222,7 +222,7 @@ By the end of this 12-week course, you will have:
 ✅ Created multi-step agentic systems  
 ✅ Built reasoning agents with advanced techniques  
 ✅ Deployed production-ready applications  
-✅ Created portfolio-ready projects for job interviews  
+✅ Created portfolio-ready projects for job interviews
 
 ## 💡 Key Topics Covered
 
@@ -288,4 +288,4 @@ Feel free to:
 
 **Happy Learning! 🚀**
 
-*Last Updated: 2026*
+*Last Updated: 2026-07-09*
